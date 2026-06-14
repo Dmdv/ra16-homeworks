@@ -21,6 +21,6 @@
     "koa-router": "^7.4.0",
     "koa2-cors": "^2.0.6",
     "passport-http-bearer": "^1.0.1",
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   }
 }
